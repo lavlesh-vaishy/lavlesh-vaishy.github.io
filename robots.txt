@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lavlesh-vaishy.github.io/sitemap.xml
+Sitemap: https://lavlesh-vaishy.github.io/india-cyber-cell/sitemap.xml
