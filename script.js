@@ -28,6 +28,8 @@ navLinks.addEventListener("click", (event) => {
 // Client reviews: real reviews yahan add karein — {name, place, text, stars}
 const REVIEWS = [];
 const rg = document.getElementById("reviewsGrid");
-if (rg) {
+if (rg && REVIEWS.length) {
+  document.getElementById("reviews").hidden = false;
+  document.querySelectorAll(".reviews-link").forEach(a => a.hidden = false);
   rg.innerHTML = REVIEWS.map(r => `<article class="card review-card"><div class="stars">${"★".repeat(r.stars || 5)}</div><p>“${r.text}”</p><b>${r.name}</b><span style="color:var(--muted);font-size:13px">${r.place || ""}</span></article>`).join("");
 }

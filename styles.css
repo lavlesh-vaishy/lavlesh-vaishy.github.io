@@ -642,3 +642,39 @@ footer {
 @media (max-width: 900px) {
   .pricing-grid, .reviews-grid, .projects-grid { grid-template-columns: 1fr; }
 }
+
+
+/* Project screenshots */
+.project-shot {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 8 / 5;
+  object-fit: cover;
+  object-position: top;
+  margin-bottom: 18px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface-2);
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+[hidden] { display: none !important; }
+
+@media (max-width: 680px) {
+  .contact-actions { flex-direction: column; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
