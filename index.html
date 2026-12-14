@@ -121,8 +121,12 @@
         </div>
 
         <div class="hero-visual" aria-label="Portrait of Lavlesh Vaishy">
+          <div class="portrait-switch" role="tablist" aria-label="Photo switcher">
+            <button class="portrait-tab active" id="tab-outdoor" onclick="switchPhoto('outdoor')">Field photo</button>
+            <button class="portrait-tab" id="tab-suit" onclick="switchPhoto('suit')">Formal photo</button>
+          </div>
           <div class="portrait-wrap">
-            <picture><source srcset="lavlesh-vaishy.webp" type="image/webp"><img class="portrait" src="lavlesh-vaishy.jpg" alt="Lavlesh Vaishy, website and app developer, Singrauli" width="600" height="599" fetchpriority="high"></picture>
+            <picture id="hero-picture"><source id="hero-source" srcset="lavlesh-vaishy.webp" type="image/webp"><img id="hero-img" class="portrait" src="lavlesh-vaishy.jpg" alt="Lavlesh Vaishy, website and app developer, Singrauli" width="720" height="900" fetchpriority="high"></picture>
           </div>
           <div class="status-card">
             <strong><span class="status-dot"></span>Available for work</strong>
@@ -150,6 +154,16 @@
             <div class="stat"><strong>3–5 din</strong><span>Starter delivery</span></div>
           </div>
           <div class="about-copy">
+            <div class="about-founder-box">
+              <picture>
+                <source srcset="lavlesh-suit.webp" type="image/webp">
+                <img src="lavlesh-suit.jpg" alt="Lavlesh Vaishy - Founder, India Cyber Cell" class="about-founder-img" width="120" height="120" loading="lazy">
+              </picture>
+              <div class="about-founder-text">
+                <h3>लवलेश वैश्य (Lavlesh Vaishy)</h3>
+                <p>Founder &amp; Developer · India Cyber Cell, Bargawan</p>
+              </div>
+            </div>
             <p>
               मैं <strong>लवलेश वैश्य</strong>, बरगवां, सिंगरौली, मध्य प्रदेश से हूँ।
               मैं <strong>India Cyber Cell</strong> का संस्थापक और एक app &amp; web developer हूँ।
