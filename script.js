@@ -24,3 +24,10 @@ navLinks.addEventListener("click", (event) => {
     document.body.classList.remove("menu-open");
   }
 });
+
+// Client reviews: real reviews yahan add karein — {name, place, text, stars}
+const REVIEWS = [];
+const rg = document.getElementById("reviewsGrid");
+if (rg) {
+  rg.innerHTML = REVIEWS.map(r => `<article class="card review-card"><div class="stars">${"★".repeat(r.stars || 5)}</div><p>“${r.text}”</p><b>${r.name}</b><span style="color:var(--muted);font-size:13px">${r.place || ""}</span></article>`).join("");
+}
