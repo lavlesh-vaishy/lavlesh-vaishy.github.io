@@ -33,3 +33,24 @@ if (rg && REVIEWS.length) {
   document.querySelectorAll(".reviews-link").forEach(a => a.hidden = false);
   rg.innerHTML = REVIEWS.map(r => `<article class="card review-card"><div class="stars">${"★".repeat(r.stars || 5)}</div><p>“${r.text}”</p><b>${r.name}</b><span style="color:var(--muted);font-size:13px">${r.place || ""}</span></article>`).join("");
 }
+
+
+// Photo switcher (Field vs Formal photo)
+function switchPhoto(type) {
+  const source = document.getElementById('hero-source');
+  const img = document.getElementById('hero-img');
+  const tabOutdoor = document.getElementById('tab-outdoor');
+  const tabSuit = document.getElementById('tab-suit');
+  if (!source || !img || !tabOutdoor || !tabSuit) return;
+  if (type === 'suit') {
+    source.srcset = 'lavlesh-suit.webp';
+    img.src = 'lavlesh-suit.jpg';
+    tabSuit.classList.add('active');
+    tabOutdoor.classList.remove('active');
+  } else {
+    source.srcset = 'lavlesh-vaishy.webp';
+    img.src = 'lavlesh-vaishy.jpg';
+    tabOutdoor.classList.add('active');
+    tabSuit.classList.remove('active');
+  }
+}
