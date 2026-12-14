@@ -741,3 +741,13 @@ footer {
   font-size: 13px;
   color: var(--muted);
 }
+
+.project-links {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.project-links .project-link {
+  margin-top: 18px;
+}
