@@ -794,3 +794,12 @@ footer {
 .review-form button { justify-self:start; cursor:pointer; }
 #reviewMsg { margin:0; color:var(--accent); }
 @media (max-width:760px){ .rf-row { grid-template-columns:1fr; } }
+
+/* Results */
+.results-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }
+.result-card { min-height:auto; }
+.result-card h3 { margin:6px 0 8px; font-size:18px; }
+.result-card p { color:var(--muted); font-size:14px; line-height:1.55; margin:0; }
+.result-num { display:block; font-size:34px; line-height:1.1; letter-spacing:-.02em; color:var(--accent); }
+@media (max-width: 900px) { .results-grid { grid-template-columns:repeat(2,1fr); } }
+@media (max-width: 560px) { .results-grid { grid-template-columns:1fr; } }
