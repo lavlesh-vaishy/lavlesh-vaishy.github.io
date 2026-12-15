@@ -751,3 +751,13 @@ footer {
 .project-links .project-link {
   margin-top: 18px;
 }
+
+.review-form { min-height:auto; margin-top:18px; display:grid; gap:14px; }
+.review-form h3 { margin:0; }
+.review-form label { display:grid; gap:6px; font-size:14px; color:var(--muted); }
+.review-form input, .review-form select, .review-form textarea { font:inherit; color:var(--text); background:transparent; border:1px solid var(--line, rgba(255,255,255,.18)); border-radius:10px; padding:10px 12px; }
+.review-form select option { color:#111; }
+.rf-row { display:grid; grid-template-columns:1fr 1fr 160px; gap:14px; }
+.review-form button { justify-self:start; cursor:pointer; }
+#reviewMsg { margin:0; color:var(--accent); }
+@media (max-width:760px){ .rf-row { grid-template-columns:1fr; } }
