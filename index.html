@@ -99,7 +99,7 @@
         <a href="#services">Services</a>
         <a href="#projects">Projects</a>
         <a href="#pricing">Pricing</a>
-        <a href="#reviews" class="reviews-link" hidden>Reviews</a>
+        <a href="#reviews" class="reviews-link">Reviews</a>
         <a href="#contact">Contact</a>
       </div>
     </div>
@@ -313,20 +313,27 @@
       </div>
     </section>
 
-    <section id="reviews" hidden>
+    <section id="reviews">
       <div class="container">
         <div class="section-heading">
           <div>
             <span class="kicker">05 / Reviews</span>
             <h2>Client reviews</h2>
           </div>
-          <p>Aapke kaam ka experience kaisa raha? WhatsApp par bhejein, yahan dikhaya jayega.</p>
+          <p>Aapke kaam ka experience kaisa raha? Neeche form bharein — check karke yahan dikhaya jayega.</p>
         </div>
         <div class="reviews-grid" id="reviewsGrid"></div>
-        <div class="review-cta card">
-          <p>Humne aapke liye website, app ya online seva ki hai? Apna review bhejein.</p>
-          <a class="button" href="https://wa.me/919893878855?text=Mera%20review%3A%20" target="_blank" rel="noopener">Review bhejein <span>↗</span></a>
-        </div>
+        <form class="review-form card" id="reviewForm">
+          <h3>Apna review bhejein</h3>
+          <div class="rf-row">
+            <label>Naam<input name="name" required maxlength="60" placeholder="Aapka naam"></label>
+            <label>Gaon / Shahar<input name="place" required maxlength="60" placeholder="Jaise: Bargawan"></label>
+            <label>Rating<select name="stars"><option value="5">★★★★★</option><option value="4">★★★★</option><option value="3">★★★</option><option value="2">★★</option><option value="1">★</option></select></label>
+          </div>
+          <label>Review<textarea name="text" required maxlength="500" rows="3" placeholder="Aapka anubhav kaisa raha?"></textarea></label>
+          <button class="button" type="submit">WhatsApp se bhejein <span>↗</span></button>
+          <p id="reviewMsg" hidden>Dhanyavaad! WhatsApp par message bhej dijiye — check karke website par lagaya jayega.</p>
+        </form>
       </div>
     </section>
 
