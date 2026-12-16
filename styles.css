@@ -955,3 +955,173 @@ body.glass-leaving .glass-backdrop { pointer-events: none; }
   .glass-lightbox-panel,
   .nav-links { transform: none !important; }
 }
+
+/* === glass theme 2026-12 === */
+:root {
+  --glass-bg: rgba(20, 25, 40, 0.45);
+  --glass-bg-strong: rgba(20, 25, 40, 0.62);
+  --glass-border: rgba(255, 255, 255, 0.18);
+  --glass-hi: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  --glass-shadow: 0 10px 34px rgba(0, 0, 0, 0.32);
+  --glass-filter: blur(14px) saturate(160%);
+}
+
+/* Colour blobs behind the glass (brand amber + indigo) */
+body::before {
+  content: "";
+  position: fixed;
+  inset: -10vmax;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(28vmax 28vmax at 82% 12%, rgba(255, 179, 26, 0.22), transparent 70%),
+    radial-gradient(32vmax 32vmax at 10% 42%, rgba(99, 102, 241, 0.2), transparent 70%),
+    radial-gradient(26vmax 26vmax at 88% 72%, rgba(255, 140, 26, 0.16), transparent 70%),
+    radial-gradient(30vmax 30vmax at 22% 95%, rgba(56, 189, 248, 0.12), transparent 70%);
+  filter: blur(30px);
+}
+
+/* Header / nav */
+.nav {
+  background: rgba(9, 11, 16, 0.42);
+  border-bottom-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: var(--glass-filter);
+  -webkit-backdrop-filter: var(--glass-filter);
+}
+.nav.scrolled {
+  background: rgba(12, 15, 24, 0.6);
+  border-color: var(--glass-border);
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+}
+body.menu-open .nav,
+body.menu-open .nav.scrolled {
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  background: rgba(12, 15, 24, 0.9);
+}
+
+/* Cards: expertise, projects, results, pricing, reviews, review form */
+.card,
+.project-card,
+.price-card {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: var(--glass-filter);
+  -webkit-backdrop-filter: var(--glass-filter);
+  box-shadow: var(--glass-shadow), var(--glass-hi);
+}
+.project-card {
+  background: linear-gradient(145deg, rgba(255, 179, 26, 0.12), transparent 55%), var(--glass-bg);
+}
+.price-card.featured {
+  background: linear-gradient(145deg, rgba(255, 179, 26, 0.18), transparent 60%), var(--glass-bg-strong);
+  border-color: rgba(255, 179, 26, 0.6);
+  box-shadow: var(--glass-shadow), 0 0 30px rgba(255, 179, 26, 0.18), var(--glass-hi);
+}
+.card:hover {
+  background: rgba(28, 34, 52, 0.58);
+}
+.project-card:hover {
+  background: linear-gradient(145deg, rgba(255, 179, 26, 0.14), transparent 55%), rgba(28, 34, 52, 0.58);
+}
+.review-form input,
+.review-form select,
+.review-form textarea {
+  background: rgba(9, 11, 16, 0.35);
+}
+
+/* Contact, stats, hero bits, founder box */
+.contact-box {
+  background:
+    radial-gradient(circle at 85% 50%, rgba(255, 179, 26, 0.16), transparent 22rem),
+    var(--glass-bg);
+  backdrop-filter: var(--glass-filter);
+  -webkit-backdrop-filter: var(--glass-filter);
+  box-shadow: var(--glass-shadow), var(--glass-hi);
+}
+.stats {
+  background: var(--glass-bg);
+  border-color: var(--glass-border);
+  backdrop-filter: var(--glass-filter);
+  -webkit-backdrop-filter: var(--glass-filter);
+  box-shadow: var(--glass-shadow), var(--glass-hi);
+}
+.status-card {
+  background: rgba(20, 25, 40, 0.6);
+  border-color: var(--glass-border);
+  backdrop-filter: var(--glass-filter);
+  -webkit-backdrop-filter: var(--glass-filter);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3), var(--glass-hi);
+}
+.portrait-wrap {
+  background: var(--glass-bg);
+  border-color: var(--glass-border);
+  backdrop-filter: var(--glass-filter);
+  -webkit-backdrop-filter: var(--glass-filter);
+}
+.portrait-switch {
+  background: rgba(20, 25, 40, 0.45);
+  border-color: var(--glass-border);
+  backdrop-filter: var(--glass-filter);
+  -webkit-backdrop-filter: var(--glass-filter);
+}
+.about-founder-box {
+  background: var(--glass-bg);
+  border-color: var(--glass-border);
+  backdrop-filter: var(--glass-filter);
+  -webkit-backdrop-filter: var(--glass-filter);
+}
+
+/* Menus & modals */
+@media (max-width: 680px) {
+  .nav-links {
+    background: rgba(20, 25, 40, 0.55);
+    border-color: var(--glass-border);
+    backdrop-filter: blur(16px) saturate(160%);
+    -webkit-backdrop-filter: blur(16px) saturate(160%);
+  }
+}
+.glass-lightbox-panel {
+  background: var(--glass-bg-strong);
+  border-color: var(--glass-border);
+  backdrop-filter: var(--glass-filter);
+  -webkit-backdrop-filter: var(--glass-filter);
+}
+.glass-lightbox-close {
+  background: rgba(20, 25, 40, 0.6);
+  backdrop-filter: var(--glass-filter);
+  -webkit-backdrop-filter: var(--glass-filter);
+}
+
+/* Footer */
+footer {
+  background: rgba(9, 11, 16, 0.35);
+  border-top-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: var(--glass-filter);
+  -webkit-backdrop-filter: var(--glass-filter);
+}
+
+/* Page loader styles live inline in index.html (#app-loader) */
+#app-loader.hide { opacity: 0; visibility: hidden; pointer-events: none; }
+
+/* Fallbacks */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .card, .project-card, .price-card, .stats, .status-card, .contact-box,
+  .about-founder-box, .portrait-wrap, .portrait-switch { background-color: rgba(20, 25, 40, 0.94); }
+  .nav, .nav.scrolled { background: rgba(9, 11, 16, 0.95); }
+  footer { background: rgba(9, 11, 16, 0.9); }
+}
+@media (prefers-reduced-transparency: reduce) {
+  body::before { display: none; }
+  .card, .project-card, .price-card, .stats, .status-card, .contact-box,
+  .about-founder-box, .portrait-wrap, .portrait-switch, .glass-lightbox-panel {
+    background-color: rgb(22, 27, 40);
+    backdrop-filter: none; -webkit-backdrop-filter: none;
+  }
+  .nav, .nav.scrolled, footer, .nav-links {
+    background: rgb(12, 15, 24);
+    backdrop-filter: none; -webkit-backdrop-filter: none;
+  }
+}
+/* === end glass theme === */
