@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://lavlesh-vaishy.github.io/sitemap.xml
 Sitemap: https://lavlesh-vaishy.github.io/india-cyber-cell/sitemap.xml
+Sitemap: https://lavlesh-vaishy.github.io/tractor-genuine-parts/sitemap.xml
